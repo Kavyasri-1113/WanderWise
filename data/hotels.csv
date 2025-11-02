@@ -1,0 +1,7 @@
+hotel_id,spot_id,Hotel_Name,Price_per_night,Rating,Type
+1,1,Hotel Agra Palace,3000,4.2,Budget
+2,1,The Taj View,7000,4.7,Luxury
+3,3,Snow Peak Resort,6000,4.5,Resort
+4,4,Sea Breeze Inn,3500,4.1,Budget
+5,4,Goa Beach Resort,8000,4.8,Luxury
+6,5,Royal Mysore Hotel,4000,4.3,Midrange

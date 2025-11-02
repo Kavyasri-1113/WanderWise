@@ -1,0 +1,6 @@
+act_id,spot_id,Activity_Name,Type,Cost,Popularity
+1,3,Paragliding,Adventure,2500,High
+2,4,Scuba Diving,Water Sport,3500,High
+3,5,Palace Tour,Cultural,500,Medium
+4,1,Heritage Walk,Cultural,300,High
+5,2,Ferry Ride,Sightseeing,100,Medium

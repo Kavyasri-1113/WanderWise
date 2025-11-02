@@ -1,0 +1,6 @@
+trans_id,spot_id,Nearest_Airport,Distance_from_Airport_km,Transport_Available
+1,1,Agra Airport,12,"Taxi, Bus"
+2,2,Mumbai Airport,25,"Metro, Taxi"
+3,3,Bhuntar Airport,50,"Bus, Taxi"
+4,4,Dabolim Airport,30,Taxi
+5,5,Mysore Airport,10,"Taxi, Bus"
